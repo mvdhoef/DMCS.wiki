@@ -7,6 +7,8 @@ Launch with:
 * Stop docker image
 * Edit /docker/minecraft/data/server.properties.  Change "online-mode=true" to "online-mode=false"
 * Run docker image
+Test:
+
     docker run -d -p 25565:25565 --name minecraft -v /docker/minecraft/data:/data mvdhoef/dmcs
     git clone git://github.com/overviewer/Minecraft-Overviewer.git
 
