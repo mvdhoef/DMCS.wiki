@@ -8,7 +8,7 @@ Launch with:
 * Edit /docker/minecraft/data/server.properties.  Change "online-mode=true" to "online-mode=false"
 * Run docker image
 
-    git clone git://github.com/overviewer/Minecraft-Overviewer.git
+     git clone git://github.com/overviewer/Minecraft-Overviewer.git
     sudo apt-get install build-essentials
     sudo apt-get install python-pip
     sudo pip install python-imaging
