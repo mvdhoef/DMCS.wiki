@@ -13,13 +13,8 @@ Launch with:
     docker run -d -p 25565:25565 --name minecraft -v /docker/minecraft/data:/data mvdhoef/dmcs
     docker run -d -p 25565:25565 --name minecraft -v /docker/minecraft/data:/data mvdhoef/dmcs
     git clone git://github.com/overviewer/Minecraft-Overviewer.git
-
     sudo apt-get install build-essentials
-    
     sudo apt-get install python-pip
-    
     sudo pip install python-imaging
-   
     sudo pip install python-dev
-    
     sudo pip install numpy'
