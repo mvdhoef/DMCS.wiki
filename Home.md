@@ -16,8 +16,8 @@ Test:
     
     sudo apt-get install python-pip
     
-sudo pip install python-imaging
+    sudo pip install python-imaging
    
-sudo pip install python-dev
+    sudo pip install python-dev
     
-sudo pip install numpy'
+    sudo pip install numpy'
